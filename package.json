@@ -1,0 +1,12 @@
+{
+  "name": "shahan-abbas-portfolio",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Responsive Shahan Abbas portfolio with editable projects, profile image upload, and lightweight motion effects.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
